@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+.docker/
+
+postgres_data/
+
+.vscode/
+.idea/
+
+.DS_Store
